@@ -3,7 +3,8 @@ This repository contains all snap lab tasks.
 # Readme.txt  
 It is a new line.......  
 And this is second line.......  
-*I am a Muslim*
+*I am a Muslim*  
+**this is bold**  
 ## Readme.pptx
 - Ali
 - Qasim
